@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- person: left half solid, right half "cut out" (transparency checker) -->
+    <group>
+        <clip-path android:pathData="M54,29 A11,11 0 1,1 54,51 A11,11 0 1,1 54,29 Z M30,82 C30,66 40,58 54,58 C68,58 78,66 78,82 Z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M24,24h30v62h-30z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M54,28h6v6h-6z M66,28h6v6h-6z M78,28h6v6h-6z M60,34h6v6h-6z M72,34h6v6h-6z M54,40h6v6h-6z M66,40h6v6h-6z M78,40h6v6h-6z M60,46h6v6h-6z M72,46h6v6h-6z M54,52h6v6h-6z M66,52h6v6h-6z M78,52h6v6h-6z M60,58h6v6h-6z M72,58h6v6h-6z M54,64h6v6h-6z M66,64h6v6h-6z M78,64h6v6h-6z M60,70h6v6h-6z M72,70h6v6h-6z M54,76h6v6h-6z M66,76h6v6h-6z M78,76h6v6h-6z M60,82h6v6h-6z M72,82h6v6h-6z" />
+        <path android:fillColor="#FF9FB8A8" android:pathData="M60,28h6v6h-6z M72,28h6v6h-6z M54,34h6v6h-6z M66,34h6v6h-6z M78,34h6v6h-6z M60,40h6v6h-6z M72,40h6v6h-6z M54,46h6v6h-6z M66,46h6v6h-6z M78,46h6v6h-6z M60,52h6v6h-6z M72,52h6v6h-6z M54,58h6v6h-6z M66,58h6v6h-6z M78,58h6v6h-6z M60,64h6v6h-6z M72,64h6v6h-6z M54,70h6v6h-6z M66,70h6v6h-6z M78,70h6v6h-6z M60,76h6v6h-6z M72,76h6v6h-6z M54,82h6v6h-6z M66,82h6v6h-6z M78,82h6v6h-6z" />
+    </group>
+    <!-- selection corners -->
+    <path
+        android:pathData="M27,38 L27,27 L38,27 M70,27 L81,27 L81,38 M81,70 L81,81 L70,81 M38,81 L27,81 L27,70"
+        android:strokeColor="#FF75FF9E"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
